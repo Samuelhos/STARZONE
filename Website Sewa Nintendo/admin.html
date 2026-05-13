@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <section class="admin">
+
+  <h2>Dashboard Admin</h2>
+
+  <!-- EDIT WEBSITE -->
+
+  <div class="booking-form">
+
+    <h2>Edit Website</h2>
+
+    <label>Upload Logo</label>
+
+    <input
+    type="file"
+    id="logoInput"
+    accept="image/*"
+    />
+
+    <label>Upload Hero Banner</label>
+
+    <input
+    type="file"
+    id="heroInput"
+    accept="image/*"
+    />
+
+    <label>Upload Gambar Nintendo</label>
+
+    <input
+    type="file"
+    id="nintendoImage"
+    accept="image/*"
+    />
+
+    <label>Upload Gambar Playbox</label>
+
+    <input
+    type="file"
+    id="playboxImage"
+    accept="image/*"
+    />
+
+    <input
+      type="text"
+      id="nintendoPrice"
+      placeholder="Harga Nintendo"
+    >
+
+    <input
+      type="text"
+      id="playboxPrice"
+      placeholder="Harga Playbox"
+    >
+
+    <button
+      class="wa-btn"
+      onclick="saveWebsiteData()"
+    >
+      Simpan Website
+    </button>
+
+  </div>
+
+  <!-- JADWAL -->
+
+  <div class="schedule">
+
+    <h2>Kelola Jadwal</h2>
+
+    <div id="adminScheduleList"></div>
+
+  </div>
+
+</section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
